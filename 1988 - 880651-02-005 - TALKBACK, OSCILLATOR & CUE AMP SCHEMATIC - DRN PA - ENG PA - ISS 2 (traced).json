@@ -1,0 +1,79 @@
+{
+ "drawing": "Consoles/1980-1989/880651 - TVO M1204B/1988 - 880651-02-005 - TALKBACK, OSCILLATOR & CUE AMP SCHEMATIC - DRN PA - ENG PA - ISS 2.jpg",
+ "version": 1,
+ "trace": "_traces/e5823b9446d8e9ea.svg",
+ "sheet": {
+  "number": "LB 880651-02-005",
+  "title": "TALKBACK, OSCILLATOR &amp; CUE AMP SCHEMATIC",
+  "dtype": "02",
+  "type": "schematic",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 90,
+  "px": [2000, 1418],
+  "mm": [431.8, 306.1],
+  "mm_per_px": 0.2159
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.0, 0.0, 324.1, 287.8],
+ "outlines": {
+  "line": {"rings": 221, "straight": {"n": 1094, "mm": 2152.9}, "curved": {"n": 109, "mm": 183.1}},
+  "text": {"rings": 71, "straight": {"n": 473, "mm": 655.4}, "curved": {"n": 66, "mm": 116.0}}
+ },
+ "centre_lines": {
+  "layers": {
+   "line": {"paths": 330, "straight": {"n": 379, "mm": 916.7}, "curved": {"n": 17, "mm": 20.1}},
+   "text": {"paths": 212, "straight": {"n": 260, "mm": 287.7}, "curved": {"n": 0, "mm": 0.0}}
+  },
+  "closed_paths": 1,
+  "orientation": {"horizontal": {"n": 181, "mm": 368.7}, "vertical": {"n": 175, "mm": 522.1}, "diagonal": {"n": 283, "mm": 313.7}},
+  "note": "straight runs by direction (within 5°); curved = runs that fit a circle"
+ },
+ "circles": [
+  {"c": [249.3, 43.2], "r": 2.2, "kind": "arc", "span": 129, "from": ["centre line"], "start": 211},
+  {"c": [263.0, 63.3], "r": 1.8, "kind": "arc", "span": 129, "from": ["centre line"], "start": 174},
+  {"c": [192.2, 21.2], "r": 1.4, "kind": "arc", "span": 152, "from": ["centre line"], "start": 332},
+  {"c": [171.6, 33.9], "r": 1.3, "kind": "arc", "span": 243, "from": ["centre line"], "start": 331},
+  {"c": [118.0, 13.9], "r": 1.1, "kind": "arc", "span": 148, "from": ["centre line"], "start": 299}
+ ],
+ "boxes": [],
+ "text": {"words": 0, "lines": [], "note": "no OCR words typed in (the sheet was read turned, or no words were found)"},
+ "dots": [],
+ "nets": {
+  "groups": 21,
+  "wire_runs": 135,
+  "dotted_junctions": 0,
+  "note": "first pass: horizontal / vertical centre-line runs of 0.8 mm or more, joined end to end; groups under 5 mm left out; components (diagonal or curved ink) separate groups; labels are OCR words within 5 mm of a free end; long straight lines along the frame left out",
+  "list": [
+   {"mm": 21.4, "runs": 2, "ends": 2, "bbox": [125.7, 66.9, 147.0, 67.8], "labels": []},
+   {"mm": 17.5, "runs": 3, "ends": 2, "bbox": [190.9, 13.0, 209.2, 13.0], "labels": []},
+   {"mm": 13.9, "runs": 1, "ends": 2, "bbox": [148.8, 56.1, 162.6, 57.2], "labels": []},
+   {"mm": 13.2, "runs": 1, "ends": 2, "bbox": [148.5, 66.7, 161.7, 67.6], "labels": []},
+   {"mm": 11.4, "runs": 1, "ends": 2, "bbox": [124.8, 71.0, 136.2, 71.0], "labels": []},
+   {"mm": 9.9, "runs": 1, "ends": 2, "bbox": [133.2, 13.0, 143.1, 13.0], "labels": []},
+   {"mm": 9.5, "runs": 1, "ends": 2, "bbox": [0.0, 287.8, 9.5, 287.8], "labels": []},
+   {"mm": 8.6, "runs": 3, "ends": 2, "bbox": [164.1, 13.0, 173.6, 13.0], "labels": []},
+   {"mm": 8.6, "runs": 4, "ends": 3, "bbox": [227.1, 32.6, 230.1, 37.4], "labels": []},
+   {"mm": 8.0, "runs": 1, "ends": 2, "bbox": [139.0, 56.1, 147.0, 56.1], "labels": []},
+   {"mm": 6.9, "runs": 2, "ends": 2, "bbox": [230.6, 40.8, 233.2, 45.3], "labels": []},
+   {"mm": 6.7, "runs": 1, "ends": 2, "bbox": [123.3, 58.5, 123.3, 65.2], "labels": []},
+   {"mm": 6.5, "runs": 2, "ends": 2, "bbox": [221.9, 13.0, 228.9, 13.0], "labels": []},
+   {"mm": 6.3, "runs": 1, "ends": 2, "bbox": [163.4, 58.7, 163.4, 65.0], "labels": []},
+   {"mm": 6.0, "runs": 1, "ends": 2, "bbox": [250.9, 13.0, 256.9, 13.0], "labels": []},
+   {"mm": 5.8, "runs": 1, "ends": 2, "bbox": [131.5, 56.3, 137.3, 56.6], "labels": []},
+   {"mm": 5.8, "runs": 1, "ends": 2, "bbox": [259.3, 25.9, 265.1, 25.9], "labels": []},
+   {"mm": 5.6, "runs": 2, "ends": 2, "bbox": [174.2, 13.0, 180.3, 13.0], "labels": []},
+   {"mm": 5.4, "runs": 2, "ends": 2, "bbox": [229.3, 25.9, 235.1, 25.9], "labels": []},
+   {"mm": 5.4, "runs": 1, "ends": 2, "bbox": [255.2, 59.6, 255.2, 65.0], "labels": []},
+   {"mm": 5.2, "runs": 1, "ends": 2, "bbox": [117.2, 71.0, 122.4, 71.0], "labels": []}
+  ]
+ },
+ "summary": [
+  "- **Sheet:** schematic LB 880651-02-005, size B (assumed) 432 × 306 mm, 2000 × 1418 px traced (0.216 mm/px), turned 90°",
+  "- **Ink extent:** 0–324 mm across, 0–288 mm up",
+  "- **Outlines:** line 221 rings, 1,094 straight (2,153 mm) / 109 curved (183 mm); text 71 rings, 473 straight (655 mm) / 66 curved (116 mm)",
+  "- **Centre lines:** 542 paths (1 closed); straight 1,204 mm, curved 20.1 mm; horizontal 369 mm, vertical 522 mm, diagonal 314 mm",
+  "- **Circles and arcs:** 0 circles, 5 arcs",
+  "- **Wiring (first pass):** 21 connected wire groups from 135 runs"
+ ]
+}

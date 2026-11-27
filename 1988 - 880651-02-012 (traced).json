@@ -1,0 +1,95 @@
+{
+ "drawing": "Consoles/1980-1989/880651 - TVO M1204B/1988 - 880651-02-012.jpg",
+ "version": 1,
+ "trace": "_traces/f1da398a4c04027d.svg",
+ "sheet": {
+  "number": "880651-02-012",
+  "title": "",
+  "dtype": "02",
+  "type": "schematic",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 270,
+  "px": [2000, 1418],
+  "mm": [431.8, 306.1],
+  "mm_per_px": 0.2159
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [241.4, 0.0, 431.8, 306.1],
+ "outlines": {
+  "line": {"rings": 112, "straight": {"n": 1227, "mm": 3510.6}, "curved": {"n": 225, "mm": 340.2}},
+  "text": {"rings": 157, "straight": {"n": 1106, "mm": 1433.2}, "curved": {"n": 326, "mm": 537.2}}
+ },
+ "centre_lines": {
+  "layers": {
+   "line": {"paths": 494, "straight": {"n": 613, "mm": 1713.4}, "curved": {"n": 72, "mm": 77.0}},
+   "text": {"paths": 686, "straight": {"n": 1039, "mm": 1040.8}, "curved": {"n": 0, "mm": 0.0}}
+  },
+  "closed_paths": 30,
+  "orientation": {"horizontal": {"n": 389, "mm": 1343.0}, "vertical": {"n": 411, "mm": 537.0}, "diagonal": {"n": 852, "mm": 874.2}},
+  "note": "straight runs by direction (within 5°); curved = runs that fit a circle"
+ },
+ "circles": [
+  {"c": [382.0, 80.2], "r": 2.2, "kind": "arc", "span": 105, "from": ["centre line"], "start": 146},
+  {"c": [381.9, 78.4], "r": 1.7, "kind": "circle", "span": 281, "from": ["centre line"]},
+  {"c": [389.9, 61.5], "r": 1.6, "kind": "circle", "span": 280, "from": ["centre line"]},
+  {"c": [249.3, 251.8], "r": 1.5, "kind": "arc", "span": 145, "from": ["centre line"], "start": 77},
+  {"c": [249.9, 251.9], "r": 1.4, "kind": "arc", "span": 161, "from": ["centre line"], "start": 265},
+  {"c": [361.8, 91.6], "r": 1.3, "kind": "arc", "span": 191, "from": ["centre line"], "start": 270},
+  {"c": [263.3, 54.2], "r": 1.3, "kind": "arc", "span": 223, "from": ["centre line"], "start": 106},
+  {"c": [258.5, 54.3], "r": 1.3, "kind": "arc", "span": 264, "from": ["centre line"], "start": 322},
+  {"c": [292.7, 33.6], "r": 1.2, "kind": "circle", "span": 274, "from": ["centre line"]},
+  {"c": [263.6, 60.8], "r": 1.2, "kind": "arc", "span": 260, "from": ["centre line"], "start": 317},
+  {"c": [263.6, 41.3], "r": 1.2, "kind": "circle", "span": 279, "from": ["centre line"]},
+  {"c": [263.7, 48.1], "r": 1.0, "kind": "arc", "span": 178, "from": ["centre line"], "start": 192},
+  {"c": [406.7, 91.9], "r": 0.9, "kind": "arc", "span": 168, "from": ["centre line"], "start": 129},
+  {"c": [261.0, 48.3], "r": 0.9, "kind": "arc", "span": 168, "from": ["centre line"], "start": 129},
+  {"c": [290.2, 33.1], "r": 0.9, "kind": "circle", "span": 281, "from": ["centre line"]},
+  {"c": [295.2, 33.2], "r": 0.9, "kind": "arc", "span": 184, "from": ["centre line"], "start": 332},
+  {"c": [290.1, 34.4], "r": 0.7, "kind": "arc", "span": 190, "from": ["centre line"], "start": 146}
+ ],
+ "boxes": [
+  {"mm": [288.4, 89.0, 301.0, 95.2], "w": 12.5, "h": 6.3, "from": "ring"},
+  {"mm": [301.2, 89.0, 313.5, 95.0], "w": 12.4, "h": 6.0, "from": "ring"},
+  {"mm": [256.7, 69.7, 412.4, 88.8], "w": 155.7, "h": 19.1, "from": "ring"},
+  {"mm": [256.7, 50.7, 293.0, 70.2], "w": 36.3, "h": 19.4, "from": "ring"},
+  {"mm": [256.5, 30.9, 323.0, 43.8], "w": 66.5, "h": 13.0, "from": "ring"},
+  {"mm": [323.2, 30.4, 412.2, 43.4], "w": 89.0, "h": 13.0, "from": "ring"},
+  {"mm": [242.0, 0.0, 431.8, 19.2], "w": 189.8, "h": 19.2, "from": "ring"}
+ ],
+ "text": {"words": 0, "lines": [], "note": "no OCR words typed in (the sheet was read turned, or no words were found)"},
+ "dots": [],
+ "nets": {
+  "groups": 16,
+  "wire_runs": 138,
+  "dotted_junctions": 0,
+  "note": "first pass: horizontal / vertical centre-line runs of 0.8 mm or more, joined end to end; groups under 5 mm left out; components (diagonal or curved ink) separate groups; labels are OCR words within 5 mm of a free end; long straight lines along the frame left out",
+  "list": [
+   {"mm": 937.7, "runs": 49, "ends": 18, "bbox": [256.3, 30.2, 412.6, 101.9], "labels": []},
+   {"mm": 25.9, "runs": 2, "ends": 2, "bbox": [334.9, 95.0, 361.2, 95.0], "labels": []},
+   {"mm": 22.7, "runs": 2, "ends": 2, "bbox": [269.7, 85.3, 292.3, 85.7], "labels": []},
+   {"mm": 21.4, "runs": 1, "ends": 2, "bbox": [272.0, 74.3, 293.4, 74.5], "labels": []},
+   {"mm": 13.0, "runs": 1, "ends": 2, "bbox": [298.8, 37.6, 311.8, 37.8], "labels": []},
+   {"mm": 8.6, "runs": 1, "ends": 2, "bbox": [241.8, 297.5, 241.8, 306.1], "labels": []},
+   {"mm": 7.6, "runs": 1, "ends": 2, "bbox": [290.8, 81.6, 298.4, 81.8], "labels": []},
+   {"mm": 7.6, "runs": 1, "ends": 2, "bbox": [302.9, 76.0, 302.9, 83.6], "labels": []},
+   {"mm": 7.6, "runs": 3, "ends": 2, "bbox": [389.9, 76.9, 393.4, 79.9], "labels": []},
+   {"mm": 7.3, "runs": 1, "ends": 2, "bbox": [285.4, 37.8, 292.8, 37.8], "labels": []},
+   {"mm": 7.3, "runs": 1, "ends": 2, "bbox": [290.4, 77.3, 297.7, 77.5], "labels": []},
+   {"mm": 7.1, "runs": 1, "ends": 2, "bbox": [280.9, 79.7, 288.0, 79.7], "labels": []},
+   {"mm": 6.5, "runs": 1, "ends": 2, "bbox": [281.1, 77.5, 287.6, 77.5], "labels": []},
+   {"mm": 6.3, "runs": 1, "ends": 2, "bbox": [281.3, 81.8, 287.6, 82.0], "labels": []},
+   {"mm": 6.3, "runs": 1, "ends": 2, "bbox": [291.0, 79.7, 297.3, 79.7], "labels": []},
+   {"mm": 5.8, "runs": 2, "ends": 2, "bbox": [368.1, 94.8, 374.4, 95.0], "labels": []}
+  ]
+ },
+ "summary": [
+  "- **Sheet:** schematic 880651-02-012, size B (assumed) 432 × 306 mm, 2000 × 1418 px traced (0.216 mm/px), turned 270°",
+  "- **Ink extent:** 241–432 mm across, 0–306 mm up",
+  "- **Outlines:** line 112 rings, 1,227 straight (3,511 mm) / 225 curved (340 mm); text 157 rings, 1,106 straight (1,433 mm) / 326 curved (537 mm)",
+  "- **Centre lines:** 1,180 paths (30 closed); straight 2,754 mm, curved 77.0 mm; horizontal 1,343 mm, vertical 537 mm, diagonal 874 mm",
+  "- **Circles and arcs:** 5 circles, 12 arcs; largest r 1.7 @ (381.9, 78.4), r 1.6 @ (389.9, 61.5), r 1.2 @ (292.7, 33.6), r 1.2 @ (263.6, 41.3)",
+  "- **Closed boxes:** 7",
+  "- **Wiring (first pass):** 16 connected wire groups from 138 runs"
+ ]
+}

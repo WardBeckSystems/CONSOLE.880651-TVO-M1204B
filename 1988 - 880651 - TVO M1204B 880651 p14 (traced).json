@@ -1,0 +1,50 @@
+{
+ "drawing": "Consoles/1980-1989/880651 - TVO M1204B/1988 - 880651 - TVO M1204B 880651.pdf",
+ "page": 14,
+ "version": 1,
+ "trace": "_traces/6891d353ca6b2ece-p14.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1546, 2000],
+  "mm": [333.8, 431.8],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "14", "pages": "23"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [11.0, 25.4, 333.8, 431.8],
+ "outlines": {
+  "line": {"rings": 125, "straight": {"n": 1498, "mm": 3427.0}, "curved": {"n": 302, "mm": 481.0}},
+  "text": {"rings": 266, "straight": {"n": 1919, "mm": 2173.6}, "curved": {"n": 559, "mm": 832.0}}
+ },
+ "circles": [],
+ "boxes": [],
+ "text": {
+  "words": 17,
+  "lines": [
+   {"mm": [36.1, 403.9, 80.5, 409.9], "text": "\\^/AFE}-BECK"},
+   {"mm": [90.7, 404.8, 147.0, 411.0], "text": "EYATEMB LTD."},
+   {"mm": [200.6, 404.8, 272.5, 410.3], "text": "|ilBS IV]AINTENANCE..."},
+   {"mm": [266.2, 404.8, 281.7, 410.3], "text": "Page"},
+   {"mm": [52.9, 337.5, 89.0, 343.4], "text": "the effects"},
+   {"mm": [92.6, 337.7, 98.7, 343.7], "text": "of"},
+   {"mm": [103.2, 338.1, 169.7, 344.1], "text": "resjdua] rmgnetism."},
+   {"mm": [172.5, 338.3, 190.9, 344.3], "text": "l,lhen"},
+   {"mm": [189.3, 338.1, 248.5, 344.7], "text": "power is removed"},
+   {"mm": [246.1, 338.3, 286.1, 344.3], "text": "from relay"}
+  ]
+ },
+ "dots": [{"c": [147.2, 407.4], "r": 0.7, "lines": 0}],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 334 × 432 mm, 1546 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 11–334 mm across, 25–432 mm up",
+  "- **Outlines:** line 125 rings, 1,498 straight (3,427 mm) / 302 curved (481 mm); text 266 rings, 1,919 straight (2,174 mm) / 559 curved (832 mm)",
+  "- **Dots (junctions):** 1",
+  "- **Words (OCR):** 17 in 10 lines: \\^/AFE}-BECK · EYATEMB LTD. · |ilBS IV]AINTENANCE... · Page · the effects · of · resjdua] rmgnetism. · l,lhen · power is removed · from relay"
+ ]
+}

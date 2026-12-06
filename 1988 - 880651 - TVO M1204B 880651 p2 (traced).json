@@ -1,0 +1,58 @@
+{
+ "drawing": "Consoles/1980-1989/880651 - TVO M1204B/1988 - 880651 - TVO M1204B 880651.pdf",
+ "page": 2,
+ "version": 1,
+ "trace": "_traces/6891d353ca6b2ece-p2.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1546, 2000],
+  "mm": [333.8, 431.8],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "2", "pages": "23"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.4, 0.0, 305.5, 431.8],
+ "outlines": {
+  "line": {"rings": 17, "straight": {"n": 699, "mm": 3152.4}, "curved": {"n": 66, "mm": 124.1}},
+  "text": {"rings": 277, "straight": {"n": 2199, "mm": 2770.2}, "curved": {"n": 630, "mm": 995.0}}
+ },
+ "circles": [],
+ "boxes": [],
+ "text": {
+  "words": 16,
+  "lines": [
+   {"mm": [35.4, 403.9, 128.9, 411.6], "text": "WARD-BECK SysteMS"},
+   {"mm": [131.5, 404.6, 147.7, 411.3], "text": "LTD"},
+   {"mm": [146.6, 368.3, 181.6, 375.0], "text": "IV_ONTARIO"},
+   {"mm": [120.5, 354.3, 211.6, 362.2], "text": "CUSTOM_M12O4B_AUDIO_CONSOLE"},
+   {"mm": [136.7, 341.8, 164.9, 348.5], "text": "TABLE OF"},
+   {"mm": [167.1, 341.1, 195.4, 348.6], "text": "CONTENIS"},
+   {"mm": [57.0, 315.4, 85.3, 322.1], "text": "WARRANTY"},
+   {"mm": [87.0, 301.8, 124.6, 309.3], "text": "Test Result"},
+   {"mm": [87.0, 288.0, 137.7, 296.2], "text": "WBS Ma intenance"},
+   {"mm": [87.0, 274.6, 161.3, 282.1], "text": "Replaceable Parts List"},
+   {"mm": [86.1, 259.9, 233.8, 269.3], "text": "Separately Suppl ied Standard Product Manuals"},
+   {"mm": [86.1, 247.2, 128.0, 256.8], "text": "Drawing List"},
+   {"mm": [86.1, 233.6, 134.9, 243.9], "text": "Drawing System"}
+  ]
+ },
+ "title_block": {
+  "mm": [28.7, 279.4, 144.4, 420.3],
+  "from": "title-block words (training set)",
+  "text": ["WARD-BECK SysteMS", "LTD", "WARRANTY", "Test Result", "WBS Ma intenance"]
+ },
+ "dots": [],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 334 × 432 mm, 1546 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 0–306 mm across, 0–432 mm up",
+  "- **Outlines:** line 17 rings, 699 straight (3,152 mm) / 66 curved (124 mm); text 277 rings, 2,199 straight (2,770 mm) / 630 curved (995 mm)",
+  "- **Words (OCR):** 16 in 13 lines: WARD-BECK SysteMS · LTD · IV_ONTARIO · CUSTOM_M12O4B_AUDIO_CONSOLE · TABLE OF · CONTENIS · WARRANTY · Test Result · WBS Ma intenance · Replaceable Parts List · Separately Suppl ied Standard Product Manuals · Drawing List",
+  "- **Title block:** (29, 279)–(144, 420) mm: WARD-BECK SysteMS · LTD · WARRANTY · Test Result · WBS Ma intenance"
+ ]
+}

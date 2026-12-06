@@ -1,0 +1,62 @@
+{
+ "drawing": "Consoles/1980-1989/880651 - TVO M1204B/1988 - 880651 - TVO M1204B 880651.pdf",
+ "page": 7,
+ "version": 1,
+ "trace": "_traces/6891d353ca6b2ece-p7.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1546, 2000],
+  "mm": [333.8, 431.8],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "7", "pages": "23"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.2, 6.3, 333.8, 431.8],
+ "outlines": {
+  "line": {"rings": 63, "straight": {"n": 1007, "mm": 3426.9}, "curved": {"n": 141, "mm": 246.9}},
+  "text": {"rings": 120, "straight": {"n": 1247, "mm": 1926.9}, "curved": {"n": 260, "mm": 428.8}},
+  "tb": {"rings": 29, "straight": {"n": 220, "mm": 252.1}, "curved": {"n": 53, "mm": 85.5}}
+ },
+ "circles": [],
+ "boxes": [],
+ "text": {
+  "words": 20,
+  "lines": [
+   {"mm": [121.6, 398.3, 186.1, 406.0], "text": "WA.FD-E}ECK"},
+   {"mm": [199.7, 399.2, 245.0, 406.9], "text": "SYSTEMS"},
+   {"mm": [260.4, 399.6, 281.3, 407.3], "text": "LTD,"},
+   {"mm": [53.8, 388.6, 88.1, 401.8], "text": "\\NE="},
+   {"mm": [120.9, 393.6, 128.2, 397.2], "text": "A41"},
+   {"mm": [132.1, 393.8, 157.0, 397.4], "text": "PFiOGFiESS"},
+   {"mm": [163.0, 394.0, 179.4, 397.6], "text": "A\\€NUE,"},
+   {"mm": [187.0, 393.8, 220.9, 397.4], "text": "SCAFAOROUGH,"},
+   {"mm": [237.1, 394.4, 250.9, 398.0], "text": "TAFrIO"},
+   {"mm": [256.3, 394.9, 274.4, 398.5], "text": "M1H 2X'"},
+   {"mm": [207.0, 388.6, 233.8, 392.2], "text": "TELEPhONE"},
+   {"mm": [241.6, 389.1, 275.7, 392.9], "text": "116 a3e 655C"},
+   {"mm": [120.3, 232.5, 283.9, 253.0], "text": "''iJBS ]I4AINTENANCE"},
+   {"mm": [246.8, 55.5, 268.6, 61.5], "text": "ISSUE"},
+   {"mm": [229.1, 48.6, 269.9, 54.6], "text": "DECEMBER"},
+   {"mm": [272.9, 49.0, 289.1, 55.0], "text": "1988"}
+  ]
+ },
+ "title_block": {
+  "mm": [193.1, 46.9, 275.3, 415.4],
+  "from": "title-block words (training set)",
+  "text": ["SYSTEMS", "LTD,", "SCAFAOROUGH,", "TAFrIO", "M1H 2X'", "TELEPhONE", "116 a3e 655C", "''iJBS ]I4AINTENANCE", "ISSUE", "DECEMBER"]
+ },
+ "dots": [],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 334 × 432 mm, 1546 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 0–334 mm across, 6–432 mm up",
+  "- **Outlines:** line 63 rings, 1,007 straight (3,427 mm) / 141 curved (247 mm); text 120 rings, 1,247 straight (1,927 mm) / 260 curved (429 mm); tb 29 rings, 220 straight (252 mm) / 53 curved (85.5 mm)",
+  "- **Words (OCR):** 20 in 16 lines: WA.FD-E}ECK · SYSTEMS · LTD, · \\NE= · A41 · PFiOGFiESS · A\\€NUE, · SCAFAOROUGH, · TAFrIO · M1H 2X' · TELEPhONE · 116 a3e 655C",
+  "- **Title block:** (193, 47)–(275, 415) mm: SYSTEMS · LTD, · SCAFAOROUGH, · TAFrIO · M1H 2X' · TELEPhONE · 116 a3e 655C · ''iJBS ]I4AINTENANCE · ISSUE · DECEMBER"
+ ]
+}
